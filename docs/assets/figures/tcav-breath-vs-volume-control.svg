@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" viewBox="0 0 760 330" width="100%"  role="img" aria-label="Pressure and flow against time for a conventional volume-control breath and for a TCAV breath"><style>svg{--alv:#ff8f9c;--cpap:#e6c65a;--cpap-soft:#2e2a12;--flow:#52d1b9;--ink:#e3ebef;--line:#2c3c47;--muted:#9aabb5;--pres:#f0b64e;--rel:#6fd39f;--rel-soft:#14301f;--surface:#17222a}@media (prefers-color-scheme:dark){svg{--alv:#ff8f9c;--cpap:#e6c65a;--cpap-soft:#2e2a12;--flow:#52d1b9;--ink:#e3ebef;--line:#2c3c47;--muted:#9aabb5;--pres:#f0b64e;--rel:#6fd39f;--rel-soft:#14301f;--surface:#17222a}}</style>
+      <rect width="760" height="330" fill="var(--surface)"/>
+      <text x="50" y="22" font-size="13" font-weight="600" fill="var(--ink)">Conventional volume control, I:E about 1:3</text>
+      <text x="420" y="22" font-size="13" font-weight="600" fill="var(--ink)">TCAV, I:E about 12:1</text>
+      <!-- axes left -->
+      <line x1="50" y1="160" x2="350" y2="160" stroke="var(--line)"/><line x1="50" y1="40" x2="50" y2="160" stroke="var(--line)"/>
+      <line x1="50" y1="250" x2="350" y2="250" stroke="var(--line)"/><line x1="50" y1="190" x2="50" y2="310" stroke="var(--line)"/>
+      <text x="8" y="50" font-size="10.5" fill="var(--muted)">cm H₂O</text><text x="8" y="200" font-size="10.5" fill="var(--muted)">L/min</text>
+      <!-- conv pressure: PEEP y=120, peak y=70 -->
+      <path d="M50 120 L90 120 L125 70 L128 120 L210 120 L245 70 L248 120 L350 120" fill="none" stroke="var(--pres)" stroke-width="2.3"/>
+      <line x1="50" y1="120" x2="350" y2="120" stroke="var(--muted)" stroke-dasharray="3 4"/>
+      <text x="262" y="114" font-size="11" fill="var(--muted)">set PEEP</text>
+      <text x="132" y="64" font-size="11" fill="var(--ink)">brief inspiration</text>
+      <text x="140" y="142" font-size="11" fill="var(--ink)">long expiration</text>
+      <path d="M50 250 L90 250 L90 215 L125 215 L125 300 C135 262 160 252 210 250 L210 215 L245 215 L245 300 C255 262 280 252 350 250" fill="none" stroke="var(--flow)" stroke-width="2.3"/>
+      <text x="262" y="282" font-size="11" fill="var(--muted)">flow returns to zero</text>
+      <!-- axes right -->
+      <line x1="420" y1="160" x2="740" y2="160" stroke="var(--line)"/><line x1="420" y1="40" x2="420" y2="160" stroke="var(--line)"/>
+      <line x1="420" y1="250" x2="740" y2="250" stroke="var(--line)"/><line x1="420" y1="190" x2="420" y2="310" stroke="var(--line)"/>
+      <!-- TCAV pressure: Phigh y=62, Plow y=160 -->
+      <rect x="452" y="40" width="208" height="120" fill="var(--cpap-soft)"/>
+      <rect x="436" y="40" width="16" height="120" fill="var(--rel-soft)"/><rect x="660" y="40" width="16" height="120" fill="var(--rel-soft)"/>
+      <path d="M420 62 L436 62 L438 158 L450 158 L452 62 L660 62 L662 158 L674 158 L676 62 L740 62" fill="none" stroke="var(--pres)" stroke-width="2.3"/>
+      <path d="M420 62 L436 62 C440 74 446 86 452 90 C458 70 470 63 490 62 L660 62 C664 74 670 86 676 90 C682 70 694 63 714 62 L740 62" fill="none" stroke="var(--alv)" stroke-width="2" stroke-dasharray="4 3"/>
+      <text x="470" y="56" font-size="11" fill="var(--ink)">P-high</text>
+      <text x="470" y="112" font-size="11.5" fill="var(--cpap)" font-weight="600">CPAP phase, about 90%</text>
+      <text x="470" y="128" font-size="11" fill="var(--ink)">T-high: slow recruitment</text>
+      <text x="552" y="176" font-size="11" fill="var(--alv)">- - alveolar pressure (TC-PEEP)</text>
+      <text x="682" y="154" font-size="11" fill="var(--muted)">P-low 0</text>
+      <text x="424" y="176" font-size="11" fill="var(--rel)" font-weight="600">release (T-low)</text>
+      <!-- TCAV flow -->
+      <rect x="436" y="190" width="16" height="120" fill="var(--rel-soft)"/><rect x="660" y="190" width="16" height="120" fill="var(--rel-soft)"/>
+      <path d="M420 250 L436 250 L437 304 L450 290 L452 204 C458 240 470 249 500 250 L660 250 L661 304 L674 290 L676 204 C682 240 694 249 724 250 L740 250" fill="none" stroke="var(--flow)" stroke-width="2.3"/>
+      <path d="M450 290 C470 268 500 256 560 252" fill="none" stroke="var(--flow)" stroke-width="1.3" stroke-dasharray="3 3" opacity=".8"/>
+      <text x="462" y="300" font-size="11" fill="var(--ink)">cut off at 75% of peak flow;</text>
+      <text x="462" y="314" font-size="11" fill="var(--muted)">dashed: where it would have gone</text>
+    </svg>

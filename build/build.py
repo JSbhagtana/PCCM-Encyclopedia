@@ -45,7 +45,10 @@ def collect(vault):
                 title=title, summary=summ, date=date or "", topic=topic)
     return pages
 
-LINK = re.compile(r"\[([^\]]+)\]\((<[^>]+>|[^)\s]+)\)")
+LINK = re.compile(r"(?<!!)\[([^\]]+)\]\((<[^>]+>|[^)\s]+)\)")
+IMG = re.compile(r"!\[([^\]]*)\]\((<[^>]+>|[^)\s]+)\)")
+IMG_EXT = (".svg", ".png", ".jpg", ".jpeg", ".webp", ".gif")
+OUT_DIR = None   # set in main(); figures are copied to OUT_DIR/assets/figures
 
 def clean_md(md, src_path, pages, root):
     out = []
@@ -55,6 +58,16 @@ def clean_md(md, src_path, pages, root):
         if any(pt in x for x in tg for pt in PRIVATE_TARGETS): continue
         out.append(line)
     md = "\n".join(out)
+    def fix_img(m):
+        alt, url = m.group(1), m.group(2).strip("<>")
+        src = os.path.normpath(os.path.join(os.path.dirname(src_path), url))
+        # only figures kept in wiki/figures are ever published
+        if not (os.sep + os.path.join("wiki", "figures") + os.sep) in src or not src.lower().endswith(IMG_EXT) or not os.path.exists(src):
+            return ""
+        dst = os.path.join(OUT_DIR, "assets", "figures"); os.makedirs(dst, exist_ok=True)
+        shutil.copy(src, os.path.join(dst, os.path.basename(src)))
+        return f"![{alt}]({root}assets/figures/{os.path.basename(src)})"
+    md = IMG.sub(fix_img, md)
     def fix(m):
         text, url = m.group(1), m.group(2).strip("<>")
         if url.startswith(("http://", "https://")): return m.group(0)
@@ -100,12 +113,13 @@ def card(p, root, extra=""):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--vault", required=True); ap.add_argument("--out", required=True)
     a = ap.parse_args(); out = a.out
+    global OUT_DIR; OUT_DIR = out
     pages = collect(a.vault)
     for sub in ("topics", "articles", "assets"):
         d = os.path.join(out, sub)
         os.makedirs(d, exist_ok=True)
-        for f in os.listdir(d):
-            if f.endswith(".html"): os.remove(os.path.join(d, f))
+        # files are overwritten in place (no deleting: the Mac folder does not allow it);
+        # a page whose topic was removed from the vault stays until removed by hand
     shutil.copy(os.path.join(HERE, "style.css"), os.path.join(out, "assets/style.css"))
     shutil.copy(os.path.join(HERE, "search.js"), os.path.join(out, "assets/search.js"))
     open(os.path.join(out, ".nojekyll"), "w").close()

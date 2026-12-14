@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 370" width="100%" role="img" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" aria-label="Median change in FVC at week 52: treprostinil versus placebo in TETON-2 and TETON-1">
+<style>svg{--ink:#14212a;--muted:#56666f;--line:#d3dce1;--trep:#0f6e74;--plac:#b0b8bd;--surface:#ffffff}@media (prefers-color-scheme:dark){svg{--ink:#e3ebef;--muted:#9aabb5;--line:#2c3c47;--trep:#5cc3c8;--plac:#5b666c;--surface:#17222a}}</style>
+<rect width="680" height="370" fill="var(--surface)"/>
+<text x="20" y="26" font-size="15" font-weight="700" fill="var(--ink)">Median change in FVC at week 52 (mL)</text>
+<text x="20" y="46" font-size="12" fill="var(--muted)">Inhaled treprostinil vs placebo; most patients also on nintedanib or pirfenidone</text>
+<line x1="80" x2="660" y1="70" y2="70" stroke="var(--line)" stroke-width="1.5"/>
+<text x="74" y="74" font-size="11" text-anchor="end" fill="var(--muted)">0</text>
+<line x1="80" x2="660" y1="125" y2="125" stroke="var(--line)" stroke-width="1"/>
+<text x="74" y="129" font-size="11" text-anchor="end" fill="var(--muted)">-50</text>
+<line x1="80" x2="660" y1="180" y2="180" stroke="var(--line)" stroke-width="1"/>
+<text x="74" y="184" font-size="11" text-anchor="end" fill="var(--muted)">-100</text>
+<line x1="80" x2="660" y1="235" y2="235" stroke="var(--line)" stroke-width="1"/>
+<text x="74" y="239" font-size="11" text-anchor="end" fill="var(--muted)">-150</text>
+<line x1="80" x2="660" y1="290" y2="290" stroke="var(--line)" stroke-width="1"/>
+<text x="74" y="294" font-size="11" text-anchor="end" fill="var(--muted)">-200</text>
+<rect x="130" y="70" width="70" height="55" rx="3" fill="var(--trep)"/>
+<text x="165.0" y="140" font-size="12" font-weight="700" text-anchor="middle" fill="var(--ink)">-49.9</text>
+<rect x="214" y="70" width="70" height="150" rx="3" fill="var(--plac)"/>
+<text x="249.0" y="235" font-size="12" font-weight="700" text-anchor="middle" fill="var(--ink)">-136.4</text>
+<text x="207" y="342" font-size="13" font-weight="700" text-anchor="middle" fill="var(--ink)">TETON-2 (n=593)</text>
+<text x="207" y="359" font-size="12" text-anchor="middle" fill="var(--trep)">difference +95.6 mL</text>
+<rect x="380" y="70" width="70" height="48" rx="3" fill="var(--trep)"/>
+<text x="415.0" y="133" font-size="12" font-weight="700" text-anchor="middle" fill="var(--ink)">-43.3</text>
+<rect x="464" y="70" width="70" height="216" rx="3" fill="var(--plac)"/>
+<text x="499.0" y="301" font-size="12" font-weight="700" text-anchor="middle" fill="var(--ink)">-196.2</text>
+<text x="457" y="342" font-size="13" font-weight="700" text-anchor="middle" fill="var(--ink)">TETON-1 (n=598)</text>
+<text x="457" y="359" font-size="12" text-anchor="middle" fill="var(--trep)">difference +130.1 mL</text>
+<rect x="480" y="58" width="12" height="12" fill="var(--trep)"/><text x="498" y="68" font-size="12" fill="var(--ink)">Treprostinil</text>
+<rect x="580" y="58" width="12" height="12" fill="var(--plac)"/><text x="598" y="68" font-size="12" fill="var(--ink)">Placebo</text>
+</svg>
