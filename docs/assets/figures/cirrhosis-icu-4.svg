@@ -1,0 +1,38 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox="0 0 760 300" role="img" aria-labelledby="balT"><style>svg{
+  --bg:#f4f6f3; --surface:#ffffff; --fg:#1a2420; --muted:#56635c; --line:#d5ddd7;
+  --accent:#9a5b00;        /* bile / bilirubin amber */
+  --accent-soft:#f6ead7;
+  --teal:#1f6f68; --teal-soft:#dcefeb;
+  --red:#a8322a; --red-soft:#f7e1de;
+  --blue:#2c5d9a; --blue-soft:#e1eaf6;
+  --display:Helvetica, Arial, sans-serif;
+  --body:Helvetica, Arial, sans-serif;
+  --mono:Helvetica, Arial, sans-serif;
+ color:var(--ink, var(--fg, #14212a)); background:#ffffff;} .fig svg{display:block;width:100%;min-width:560px;height:auto} svg text{font-family:var(--body);fill:var(--fg)} svg .t-muted{fill:var(--muted)} svg .t-acc{fill:var(--accent)} svg .t-red{fill:var(--red)} svg .t-teal{fill:var(--teal)} svg .t-blue{fill:var(--blue)} svg .box{fill:var(--bg);stroke:var(--line);stroke-width:1.5} svg .box-acc{fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.5} svg .box-red{fill:var(--red-soft);stroke:var(--red);stroke-width:1.5} svg .box-teal{fill:var(--teal-soft);stroke:var(--teal);stroke-width:1.5} svg .box-blue{fill:var(--blue-soft);stroke:var(--blue);stroke-width:1.5} svg .ln{stroke:var(--muted);stroke-width:1.6;fill:none} svg .ln-acc{stroke:var(--accent);stroke-width:2;fill:none} svg .ln-red{stroke:var(--red);stroke-width:2;fill:none} svg .ln-teal{stroke:var(--teal);stroke-width:2;fill:none} svg .fill-acc{fill:var(--accent)} svg .fill-red{fill:var(--red)} svg .fill-teal{fill:var(--teal)} svg .fill-muted{fill:var(--muted)} svg .fill-blue{fill:var(--blue)}</style><rect x='-10000' y='-10000' width='30000' height='30000' fill='#ffffff'/>
+  <title id="balT">Rebalanced hemostasis in cirrhosis</title>
+  <g font-size="12">
+  <polygon points="380,250 360,282 400,282" class="fill-muted"/>
+  <line x1="120" y1="246" x2="640" y2="254" stroke-width="6" style="stroke:var(--fg)"/>
+  <rect x="30" y="24" width="300" height="214" rx="10" class="box-red"/>
+  <text x="180" y="48" text-anchor="middle" font-weight="600" font-size="13" class="t-red">Favors BLEEDING ↓</text>
+  <text x="46" y="74">• Thrombocytopenia (spleen, ↓ TPO)</text>
+  <text x="46" y="94">• Platelet dysfunction (uremia/AKI)</text>
+  <text x="46" y="114">• ↓ II, V, VII, IX, X, XI (INR ↑)</text>
+  <text x="46" y="134">• ↓ / dysfunctional fibrinogen</text>
+  <text x="46" y="154">• Hyperfibrinolysis (↑ tPA, ↓ TAFI,</text>
+  <text x="58" y="170">↓ α2-antiplasmin)</text>
+  <text x="46" y="190" font-weight="600">• Portal hypertension itself</text>
+  <text x="58" y="206" class="t-muted">most cirrhotic bleeding is</text>
+  <text x="58" y="222" class="t-muted">hemodynamic, not coagulopathic</text>
+  <rect x="430" y="24" width="300" height="214" rx="10" class="box-blue"/>
+  <text x="580" y="48" text-anchor="middle" font-weight="600" font-size="13" class="t-blue">Favors CLOTTING ↑</text>
+  <text x="446" y="74">• ↑ von Willebrand factor (very high)</text>
+  <text x="446" y="94">• ↓ ADAMTS13</text>
+  <text x="446" y="114">• ↑ Factor VIII (made outside liver)</text>
+  <text x="446" y="134">• ↓ Protein C, protein S</text>
+  <text x="446" y="154">• ↓ Antithrombin</text>
+  <text x="446" y="174">• ↓ Plasminogen</text>
+  <text x="446" y="194">• Stasis (portal flow, immobility)</text>
+  <text x="446" y="222" class="t-muted">→ PVT, DVT/PE, circuit clotting on CRRT</text>
+  </g>
+</svg>

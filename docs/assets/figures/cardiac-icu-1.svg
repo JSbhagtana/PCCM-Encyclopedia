@@ -1,0 +1,86 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox="0 0 880 400" role="img" aria-label="Circuit diagram of the seven components regulating cardiovascular performance: intravascular volume filling the loop, the heart, arteriolar resistance, capillaries, venules, the venous capacitance circuit, and mainstream patency, each annotated with the shock lesion that affects it."><style>svg{
+  --bg:#F4F7F8; --surface:#FFFFFF; --surface-2:#E9EFF1; --ink:#11181D; --ink-2:#4B5A64;
+  --line:#D2DDE2; --line-strong:#B4C4CB;
+  --accent:#0F6579; --accent-soft:#E0EFF3; --accent-ink:#0B4C5B;
+  --alert:#A03728; --alert-soft:#FAEAE6;
+  --good:#256A4E; --good-soft:#E4F1EA;
+  --amber:#7E5B0E; --amber-soft:#F9F0D9;
+  --violet:#5A4A8A; --violet-soft:#EDEAF6;
+  --shadow:0 1px 2px rgba(17,24,29,.06), 0 8px 24px -16px rgba(17,24,29,.30);
+  --sans:Helvetica, Arial, sans-serif;
+  --serif:Helvetica, Arial, sans-serif;
+  --mono:Helvetica, Arial, sans-serif;
+  color-scheme:light;
+ color:var(--ink, var(--fg, #14212a)); background:#ffffff;} figure svg{display:block;width:100%;height:auto;max-width:100%;color:var(--ink)}</style><rect x='-10000' y='-10000' width='30000' height='30000' fill='#ffffff'/>
+      <defs>
+        <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+        </marker>
+      </defs>
+      <!-- volume band -->
+      <rect x="8" y="36" width="864" height="330" rx="16" fill="none" stroke="currentColor" stroke-opacity=".22" stroke-dasharray="5 5"/>
+      <text x="20" y="26" font-family="IBM Plex Sans, sans-serif" font-size="12.5" font-weight="600" fill="currentColor">
+        <tspan fill="#0F6579">1</tspan> Intravascular volume — fills the entire circuit; hemorrhage, dehydration and capillary leak empty it
+      </text>
+
+      <!-- boxes row 1 -->
+      <g font-family="IBM Plex Sans, sans-serif">
+        <rect x="20" y="64" width="170" height="80" rx="9" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <text x="34" y="88" font-size="13.5" font-weight="600" fill="currentColor"><tspan fill="#0F6579">2</tspan> Heart</text>
+        <text x="34" y="108" font-size="11" fill="currentColor" fill-opacity=".75">rate, contractility,</text>
+        <text x="34" y="123" font-size="11" fill="currentColor" fill-opacity=".75">loading, valves</text>
+        <text x="34" y="138" font-size="10.5" font-style="italic" fill="#A03728">MI ≥40% LV mass</text>
+
+        <rect x="230" y="64" width="170" height="80" rx="9" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <text x="244" y="88" font-size="13.5" font-weight="600" fill="currentColor"><tspan fill="#0F6579">3</tspan> Arterioles</text>
+        <text x="244" y="108" font-size="11" fill="currentColor" fill-opacity=".75">resistance circuit;</text>
+        <text x="244" y="123" font-size="11" fill="currentColor" fill-opacity=".75">sets afterload + distribution</text>
+        <text x="244" y="138" font-size="10.5" font-style="italic" fill="#A03728">tone lost → distributive</text>
+
+        <rect x="440" y="64" width="170" height="80" rx="9" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <text x="454" y="88" font-size="13.5" font-weight="600" fill="currentColor"><tspan fill="#0F6579">4</tspan> Capillaries</text>
+        <text x="454" y="108" font-size="11" fill="currentColor" fill-opacity=".75">nutrient exchange,</text>
+        <text x="454" y="123" font-size="11" fill="currentColor" fill-opacity=".75">fluid flux</text>
+        <text x="454" y="138" font-size="10.5" font-style="italic" fill="#A03728">leak; AV shunting</text>
+
+        <rect x="650" y="64" width="170" height="80" rx="9" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <text x="664" y="88" font-size="13.5" font-weight="600" fill="currentColor"><tspan fill="#0F6579">5</tspan> Venules</text>
+        <text x="664" y="108" font-size="11" fill="currentColor" fill-opacity=".75">lowest shear stress;</text>
+        <text x="664" y="123" font-size="11" fill="currentColor" fill-opacity=".75">10–15% of total SVR</text>
+        <text x="664" y="138" font-size="10.5" font-style="italic" fill="#A03728">occlusion → edema</text>
+
+        <rect x="440" y="262" width="170" height="76" rx="9" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <text x="454" y="286" font-size="13.5" font-weight="600" fill="currentColor"><tspan fill="#0F6579">6</tspan> Venous capacitance</text>
+        <text x="454" y="306" font-size="11" fill="currentColor" fill-opacity=".75">holds &gt;80% of blood volume</text>
+        <text x="454" y="326" font-size="10.5" font-style="italic" fill="#A03728">tone ↓ → venous return ↓</text>
+      </g>
+
+      <!-- flow arrows -->
+      <g stroke="currentColor" stroke-width="1.6" fill="none" marker-end="url(#ar)">
+        <line x1="190" y1="104" x2="226" y2="104"/>
+        <line x1="400" y1="104" x2="436" y2="104"/>
+        <line x1="610" y1="104" x2="646" y2="104"/>
+        <polyline points="735,144 735,300 616,300"/>
+        <polyline points="440,300 105,300 105,148"/>
+      </g>
+      <g font-family="IBM Plex Sans, sans-serif" font-size="10.5" fill="currentColor" fill-opacity=".75">
+        <text x="208" y="162" text-anchor="middle">ejects</text>
+        <text x="418" y="162" text-anchor="middle">SVR</text>
+        <text x="630" y="162" text-anchor="middle">exchange</text>
+        <text x="748" y="222">collects</text>
+        <text x="128" y="226">venous return → preload</text>
+      </g>
+
+      <!-- obstruction markers -->
+      <g>
+        <circle cx="208" cy="128" r="9" fill="none" stroke="#A03728" stroke-width="1.8"/>
+        <line x1="202" y1="134" x2="214" y2="122" stroke="#A03728" stroke-width="1.8"/>
+        <circle cx="105" cy="222" r="9" fill="none" stroke="#A03728" stroke-width="1.8"/>
+        <line x1="99" y1="228" x2="111" y2="216" stroke="#A03728" stroke-width="1.8"/>
+        <text x="250" y="192" font-family="IBM Plex Sans, sans-serif" font-size="11.5" font-weight="600" fill="#A03728">
+          <tspan fill="#0F6579">7</tspan> Mainstream patency
+        </text>
+        <text x="250" y="208" font-family="IBM Plex Sans, sans-serif" font-size="10.5" fill="currentColor" fill-opacity=".75">outflow block: PE, dynamic LVOT obstruction</text>
+        <text x="250" y="223" font-family="IBM Plex Sans, sans-serif" font-size="10.5" fill="currentColor" fill-opacity=".75">inflow block: tamponade, tension pneumothorax</text>
+      </g>
+    </svg>

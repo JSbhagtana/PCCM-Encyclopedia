@@ -1,0 +1,49 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox="0 0 760 330" role="img" aria-labelledby="hvpgT"><style>svg{
+  --bg:#f4f6f3; --surface:#ffffff; --fg:#1a2420; --muted:#56635c; --line:#d5ddd7;
+  --accent:#9a5b00;        /* bile / bilirubin amber */
+  --accent-soft:#f6ead7;
+  --teal:#1f6f68; --teal-soft:#dcefeb;
+  --red:#a8322a; --red-soft:#f7e1de;
+  --blue:#2c5d9a; --blue-soft:#e1eaf6;
+  --display:Helvetica, Arial, sans-serif;
+  --body:Helvetica, Arial, sans-serif;
+  --mono:Helvetica, Arial, sans-serif;
+ color:var(--ink, var(--fg, #14212a)); background:#ffffff;} .fig svg{display:block;width:100%;min-width:560px;height:auto} svg text{font-family:var(--body);fill:var(--fg)} svg .t-muted{fill:var(--muted)} svg .t-acc{fill:var(--accent)} svg .t-red{fill:var(--red)} svg .t-teal{fill:var(--teal)} svg .t-blue{fill:var(--blue)} svg .box{fill:var(--bg);stroke:var(--line);stroke-width:1.5} svg .box-acc{fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.5} svg .box-red{fill:var(--red-soft);stroke:var(--red);stroke-width:1.5} svg .box-teal{fill:var(--teal-soft);stroke:var(--teal);stroke-width:1.5} svg .box-blue{fill:var(--blue-soft);stroke:var(--blue);stroke-width:1.5} svg .ln{stroke:var(--muted);stroke-width:1.6;fill:none} svg .ln-acc{stroke:var(--accent);stroke-width:2;fill:none} svg .ln-red{stroke:var(--red);stroke-width:2;fill:none} svg .ln-teal{stroke:var(--teal);stroke-width:2;fill:none} svg .fill-acc{fill:var(--accent)} svg .fill-red{fill:var(--red)} svg .fill-teal{fill:var(--teal)} svg .fill-muted{fill:var(--muted)} svg .fill-blue{fill:var(--blue)}</style><rect x='-10000' y='-10000' width='30000' height='30000' fill='#ffffff'/>
+  <title id="hvpgT">Hepatic venous pressure gradient measurement and clinical thresholds</title>
+  <!-- left: catheter schematic -->
+  <text x="20" y="24" font-weight="600" font-size="14">Measuring HVPG</text>
+  <rect x="20" y="40" width="300" height="230" rx="10" class="box"/>
+  <text x="40" y="66" font-size="12" class="t-muted">IVC</text>
+  <rect x="38" y="74" width="26" height="180" rx="6" class="box-blue"/>
+  <path d="M64 120 C120 120 150 110 210 110" class="ln" stroke-width="14" stroke-linecap="round" style="stroke:var(--blue-soft)"/>
+  <path d="M64 120 C120 120 150 110 210 110" class="ln"/>
+  <text x="104" y="102" font-size="12" class="t-muted">hepatic vein</text>
+  <circle cx="214" cy="110" r="9" class="box-acc"/>
+  <text x="228" y="105" font-size="12">balloon</text>
+  <text x="228" y="120" font-size="12">occluded</text>
+  <rect x="200" y="140" width="100" height="70" rx="8" class="box-teal"/>
+  <text x="250" y="168" font-size="12" text-anchor="middle">sinusoids</text>
+  <text x="250" y="184" font-size="11" text-anchor="middle" class="t-muted">≈ portal pressure</text>
+  <text x="40" y="292" font-size="12"><tspan font-weight="600">WHVP</tspan> (wedged) ≈ sinusoidal pressure</text>
+  <text x="40" y="310" font-size="12"><tspan font-weight="600">FHVP</tspan> (free) ≈ IVC · <tspan font-weight="600" class="t-acc">HVPG = WHVP − FHVP</tspan></text>
+  <!-- right: threshold ladder -->
+  <text x="370" y="24" font-weight="600" font-size="14">What each HVPG level means (mmHg)</text>
+  <line x1="400" y1="50" x2="400" y2="290" class="ln"/>
+  <g font-size="12">
+    <rect x="392" y="262" width="16" height="28" class="fill-teal"/>
+    <text x="420" y="281">1–5 · normal</text>
+    <rect x="392" y="222" width="16" height="40" class="fill-muted"/>
+    <text x="420" y="246">6–9 · portal HTN, subclinical</text>
+    <rect x="392" y="182" width="16" height="40" class="fill-acc"/>
+    <text x="420" y="198"><tspan font-weight="600">≥10 · CSPH</tspan>: varices form, risk of first</text>
+    <text x="420" y="213">decompensation → start NSBB (carvedilol)</text>
+    <rect x="392" y="142" width="16" height="40" class="fill-acc" opacity=".8"/>
+    <text x="420" y="166"><tspan font-weight="600">≥12</tspan> · varices can bleed; ascites</text>
+    <rect x="392" y="102" width="16" height="40" class="fill-red" opacity=".8"/>
+    <text x="420" y="126"><tspan font-weight="600">≥16</tspan> · higher mortality</text>
+    <rect x="392" y="50" width="16" height="52" class="fill-red"/>
+    <text x="420" y="70"><tspan font-weight="600">≥20 during a bleed</tspan> · failure to control,</text>
+    <text x="420" y="85">early rebleed, high 1-yr mortality</text>
+    <text x="420" y="100" class="t-muted">(the physiology behind pre-emptive TIPS)</text>
+  </g>
+</svg>

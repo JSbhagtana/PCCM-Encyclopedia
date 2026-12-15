@@ -12,7 +12,14 @@ DROP_LINE_PATTERNS = [r"case series describes", r"your case series", r"your case
 # a line that links to any of these is dropped entirely (private pages, unpublished research)
 PRIVATE_TARGETS = ["/wiki/Research/", "/wiki/People/", "/wiki/Life/", "/sources/research/", "/sources/claude-memory/",
                    "purulent-pericarditis", "Under_Pressure"]
-SECTION_NAMES = {"Pulmonary": "Pulmonary", "Critical-Care": "Critical care", "": "Methods"}
+# Medicine/ folders follow the ABIM Pulmonary Disease blueprint
+SECTIONS = [("01-Obstructive","Obstructive lung disease"),("02-Critical-Care","Critical care"),("03-DPLD","Diffuse parenchymal lung disease"),
+            ("04-Sleep-Neuromuscular","Sleep, neuromuscular & skeletal"),("05-Infections","Infections"),("06-Neoplasia","Neoplasia"),
+            ("07-Vascular","Vascular diseases"),("08-Pleural","Pleural disease"),("09-Quality-Safety","Quality, safety & complications"),
+            ("10-Physiology-Symptoms","Physiology & symptoms"),("11-Epidemiology","Epidemiology"),("12-Transplantation","Transplantation"),
+            ("13-Occupational","Occupational & environmental")]
+SECTION_NAMES = dict(SECTIONS)
+ORDER = [n for _, n in SECTIONS]
 SITE_TITLE = "PCCM Encyclopedia"
 SITE_SUB = "Jag's pulmonary & critical care notes"
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -155,10 +162,10 @@ def main():
     # encyclopedia
     secs = {}
     for p in topics: secs.setdefault(p["section"], []).append(p)
-    order = ["Pulmonary", "Critical care", "Methods"]
+    order = ORDER
     enc = ['<h1>Encyclopedia</h1><p class="lede">Every topic in the knowledge base, by section. Use search to jump straight to a term.</p>',
            '<input id="q" class="search" type="search" placeholder="Search topics and articles… (e.g. three-density sign)" autocomplete="off"><div id="results"></div>']
-    for s in sorted(secs, key=lambda s: order.index(s) if s in order else 9):
+    for s in sorted(secs, key=lambda s: order.index(s) if s in order else 99):
         enc.append(f'<h2>{html.escape(s)} <span class="count">{len(secs[s])}</span></h2><div class="grid">' + "".join(card(p, "") for p in secs[s]) + "</div>")
     open(os.path.join(out, "encyclopedia.html"), "w").write(page("Encyclopedia", "".join(enc), "", "encyclopedia.html"))
     # articles archive
@@ -176,7 +183,7 @@ def main():
             '<input id="q" class="search" type="search" placeholder="Search the encyclopedia…" autocomplete="off"><div id="results"></div>'
             f'<h2>Recent articles</h2><div class="grid">{recent}</div>'
             f'<h2>Browse by section</h2><div class="grid">' +
-            "".join(f'<a class="card" href="encyclopedia.html"><span class="kicker">{len(secs[s])} topic{"s" if len(secs[s])!=1 else ""}</span><h3>{html.escape(s)}</h3><p>{", ".join(html.escape(p["title"]) for p in secs[s][:5])}…</p></a>' for s in sorted(secs, key=lambda s: order.index(s) if s in order else 9)) + "</div>")
+            "".join(f'<a class="card" href="encyclopedia.html"><span class="kicker">{len(secs[s])} topic{"s" if len(secs[s])!=1 else ""}</span><h3>{html.escape(s)}</h3><p>{", ".join(html.escape(p["title"]) for p in secs[s][:5])}…</p></a>' for s in sorted(secs, key=lambda s: order.index(s) if s in order else 99)) + "</div>")
     open(os.path.join(out, "index.html"), "w").write(page("Home", home, "", "index.html", SITE_SUB))
     about = ("<h1>About</h1><p class='lede'>A personal study encyclopedia for pulmonary and critical care medicine.</p>"
              "<p>These pages are written from my own notes, board-review Anki decks and reading, and kept in an Obsidian vault. "

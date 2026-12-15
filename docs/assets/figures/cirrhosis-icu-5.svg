@@ -1,0 +1,55 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox="0 0 760 250" role="img" aria-labelledby="avhT"><style>svg{
+  --bg:#f4f6f3; --surface:#ffffff; --fg:#1a2420; --muted:#56635c; --line:#d5ddd7;
+  --accent:#9a5b00;        /* bile / bilirubin amber */
+  --accent-soft:#f6ead7;
+  --teal:#1f6f68; --teal-soft:#dcefeb;
+  --red:#a8322a; --red-soft:#f7e1de;
+  --blue:#2c5d9a; --blue-soft:#e1eaf6;
+  --display:Helvetica, Arial, sans-serif;
+  --body:Helvetica, Arial, sans-serif;
+  --mono:Helvetica, Arial, sans-serif;
+ color:var(--ink, var(--fg, #14212a)); background:#ffffff;} .fig svg{display:block;width:100%;min-width:560px;height:auto} svg text{font-family:var(--body);fill:var(--fg)} svg .t-muted{fill:var(--muted)} svg .t-acc{fill:var(--accent)} svg .t-red{fill:var(--red)} svg .t-teal{fill:var(--teal)} svg .t-blue{fill:var(--blue)} svg .box{fill:var(--bg);stroke:var(--line);stroke-width:1.5} svg .box-acc{fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.5} svg .box-red{fill:var(--red-soft);stroke:var(--red);stroke-width:1.5} svg .box-teal{fill:var(--teal-soft);stroke:var(--teal);stroke-width:1.5} svg .box-blue{fill:var(--blue-soft);stroke:var(--blue);stroke-width:1.5} svg .ln{stroke:var(--muted);stroke-width:1.6;fill:none} svg .ln-acc{stroke:var(--accent);stroke-width:2;fill:none} svg .ln-red{stroke:var(--red);stroke-width:2;fill:none} svg .ln-teal{stroke:var(--teal);stroke-width:2;fill:none} svg .fill-acc{fill:var(--accent)} svg .fill-red{fill:var(--red)} svg .fill-teal{fill:var(--teal)} svg .fill-muted{fill:var(--muted)} svg .fill-blue{fill:var(--blue)}</style><rect x='-10000' y='-10000' width='30000' height='30000' fill='#ffffff'/>
+  <title id="avhT">Timeline for acute variceal hemorrhage management</title>
+  <g font-size="12">
+  <line x1="30" y1="60" x2="730" y2="60" stroke-width="3" style="stroke:var(--fg)"/>
+  <g><circle cx="60" cy="60" r="8" class="fill-red"/><text x="60" y="36" text-anchor="middle" font-weight="600">0 h</text></g>
+  <g><circle cx="270" cy="60" r="8" class="fill-acc"/><text x="270" y="36" text-anchor="middle" font-weight="600">≤12 h</text></g>
+  <g><circle cx="470" cy="60" r="8" class="fill-acc"/><text x="470" y="36" text-anchor="middle" font-weight="600">≤72 h (ideally &lt;24 h)</text></g>
+  <g><circle cx="680" cy="60" r="8" class="fill-teal"/><text x="680" y="36" text-anchor="middle" font-weight="600">Days 2–7</text></g>
+  <rect x="20" y="82" width="200" height="158" rx="8" class="box-red"/>
+  <text x="32" y="102" font-weight="600">Resuscitate &amp; start drugs</text>
+  <text x="32" y="122">• Airway: intubate if HE/vomiting</text>
+  <text x="32" y="140">• Octreotide 50 µg IV, 50 µg/h</text>
+  <text x="32" y="158">• Ceftriaxone 1 g q24h</text>
+  <text x="32" y="176">• Transfuse at Hb &lt;7 (goal 7–8)</text>
+  <text x="32" y="194">• No routine FFP / platelets</text>
+  <text x="32" y="212">• IV PPI until EGD</text>
+  <text x="32" y="230">• Erythromycin 250 mg pre-EGD</text>
+  <rect x="232" y="82" width="190" height="158" rx="8" class="box-acc"/>
+  <text x="244" y="102" font-weight="600">Endoscopy</text>
+  <text x="244" y="122">• Band ligation (esophageal)</text>
+  <text x="244" y="140">• Gastric (GOV2/IGV1):</text>
+  <text x="256" y="156">cyanoacrylate, TIPS or BRTO</text>
+  <text x="244" y="176">• Uncontrolled → balloon</text>
+  <text x="256" y="192">tamponade (≤24 h) or</text>
+  <text x="256" y="208">esophageal stent as bridge</text>
+  <text x="244" y="228">→ salvage TIPS</text>
+  <rect x="434" y="82" width="140" height="158" rx="8" class="box-acc"/>
+  <text x="446" y="102" font-weight="600">Pre-emptive TIPS</text>
+  <text x="446" y="122">• Child C 10–13</text>
+  <text x="446" y="140">• Child B 8–9 with</text>
+  <text x="458" y="156">active bleeding at EGD</text>
+  <text x="446" y="176" class="t-muted">Lower rebleeding</text>
+  <text x="446" y="192" class="t-muted">and better survival</text>
+  <text x="446" y="210" class="t-muted">(García-Pagán 2010)</text>
+  <rect x="586" y="82" width="160" height="158" rx="8" class="box-teal"/>
+  <text x="598" y="102" font-weight="600">Secondary prophylaxis</text>
+  <text x="598" y="122">• Vasoactive 2–5 days</text>
+  <text x="598" y="140">• Antibiotic up to 7 days</text>
+  <text x="598" y="158">• NSBB (carvedilol) +</text>
+  <text x="610" y="174">EVL to eradication</text>
+  <text x="598" y="192">• Lactulose for HE risk</text>
+  <text x="598" y="210">• Short PPI after banding</text>
+  <text x="598" y="228">• Transplant referral</text>
+  </g>
+</svg>

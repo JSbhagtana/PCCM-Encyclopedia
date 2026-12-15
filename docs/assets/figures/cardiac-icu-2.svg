@@ -1,0 +1,88 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox="0 0 880 480" role="img" aria-label="Tree diagram decomposing oxygen delivery into cardiac output and arterial oxygen content, with a third branch for oxygen extraction, listing the failure mode and the corresponding intervention for each sub-determinant."><style>svg{
+  --bg:#F4F7F8; --surface:#FFFFFF; --surface-2:#E9EFF1; --ink:#11181D; --ink-2:#4B5A64;
+  --line:#D2DDE2; --line-strong:#B4C4CB;
+  --accent:#0F6579; --accent-soft:#E0EFF3; --accent-ink:#0B4C5B;
+  --alert:#A03728; --alert-soft:#FAEAE6;
+  --good:#256A4E; --good-soft:#E4F1EA;
+  --amber:#7E5B0E; --amber-soft:#F9F0D9;
+  --violet:#5A4A8A; --violet-soft:#EDEAF6;
+  --shadow:0 1px 2px rgba(17,24,29,.06), 0 8px 24px -16px rgba(17,24,29,.30);
+  --sans:Helvetica, Arial, sans-serif;
+  --serif:Helvetica, Arial, sans-serif;
+  --mono:Helvetica, Arial, sans-serif;
+  color-scheme:light;
+ color:var(--ink, var(--fg, #14212a)); background:#ffffff;} figure svg{display:block;width:100%;height:auto;max-width:100%;color:var(--ink)}</style><rect x='-10000' y='-10000' width='30000' height='30000' fill='#ffffff'/>
+      <defs>
+        <marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+        </marker>
+      </defs>
+      <g font-family="IBM Plex Sans, sans-serif">
+        <rect x="300" y="8" width="280" height="46" rx="9" fill="none" stroke="currentColor" stroke-width="2"/>
+        <text x="440" y="30" text-anchor="middle" font-size="14" font-weight="600" fill="currentColor">Tissue oxygen availability</text>
+        <text x="440" y="46" text-anchor="middle" font-size="11.5" font-family="IBM Plex Mono, monospace" fill="#0F6579">DO&#8322; = CO × CaO&#8322;</text>
+
+        <g stroke="currentColor" stroke-width="1.5" fill="none" marker-end="url(#ar2)">
+          <polyline points="440,54 440,74 150,74 150,96"/>
+          <polyline points="440,54 440,96"/>
+          <polyline points="440,54 440,74 730,74 730,96"/>
+        </g>
+
+        <!-- column headers -->
+        <rect x="20" y="96" width="260" height="34" rx="7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <text x="150" y="118" text-anchor="middle" font-size="13" font-weight="600" fill="currentColor">Cardiac output</text>
+        <rect x="310" y="96" width="260" height="34" rx="7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <text x="440" y="118" text-anchor="middle" font-size="13" font-weight="600" fill="currentColor">Arterial O&#8322; content</text>
+        <rect x="600" y="96" width="260" height="34" rx="7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <text x="730" y="118" text-anchor="middle" font-size="13" font-weight="600" fill="currentColor">Extraction &amp; use (ERo&#8322;)</text>
+
+        <!-- items -->
+        <g font-size="12" font-weight="600" fill="currentColor">
+          <text x="34" y="166">Rate and rhythm</text>
+          <text x="34" y="222">Preload</text>
+          <text x="34" y="278">Contractility</text>
+          <text x="34" y="334">Mainstream patency</text>
+          <text x="324" y="166">Hemoglobin</text>
+          <text x="324" y="222">SaO&#8322;</text>
+          <text x="324" y="278">Hb binding function</text>
+          <text x="324" y="334">Dissolved (0.003 × PaO&#8322;)</text>
+          <text x="614" y="166">Flow distribution</text>
+          <text x="614" y="222">Capillary recruitment</text>
+          <text x="614" y="278">Mitochondrial use</text>
+          <text x="614" y="334">Demand side</text>
+        </g>
+        <g font-size="10.5" fill="currentColor" fill-opacity=".72">
+          <text x="34" y="182">VT / VF, bradyarrhythmia, AF with RVR</text>
+          <text x="34" y="238">hemorrhage; capacitance ↑ in sepsis</text>
+          <text x="34" y="294">infarct, septic cardiomyopathy, valve</text>
+          <text x="34" y="350">PE, tamponade, tension pneumothorax</text>
+          <text x="324" y="182">hemorrhage, dilution</text>
+          <text x="324" y="238">hypoxemic respiratory failure</text>
+          <text x="324" y="294">carbon monoxide, methemoglobin</text>
+          <text x="324" y="350">contributes little — never the answer</text>
+          <text x="614" y="182">sepsis, anaphylaxis, sedative excess</text>
+          <text x="614" y="238">microthrombi, adhesion, endothelial edema</text>
+          <text x="614" y="294">cytopathic dysoxia — ATP fails despite DO&#8322;</text>
+          <text x="614" y="350">fever, shivering, work of breathing</text>
+        </g>
+        <g font-size="10.5" font-style="italic" fill="#0F6579">
+          <text x="34" y="198">→ cardiovert / pace</text>
+          <text x="34" y="254">→ fluid challenge, PLR test</text>
+          <text x="34" y="310">→ inotrope (Ch. 81)</text>
+          <text x="34" y="366">→ relieve the obstruction</text>
+          <text x="324" y="198">→ transfuse; 1:1:1 in trauma</text>
+          <text x="324" y="254">→ oxygen, PEEP, ventilation</text>
+          <text x="324" y="310">→ O&#8322; ± hyperbaric</text>
+          <text x="324" y="366">→ no lever here</text>
+          <text x="614" y="198">→ vasopressor to restore tone</text>
+          <text x="614" y="254">→ no reliable drug lever</text>
+          <text x="614" y="310">→ no drug lever — source control, time</text>
+          <text x="614" y="366">→ cool, sedate, ventilate</text>
+        </g>
+
+        <line x1="20" y1="392" x2="860" y2="392" stroke="currentColor" stroke-opacity=".25"/>
+        <text x="20" y="418" font-size="11.5" font-family="IBM Plex Mono, monospace" fill="currentColor">DO&#8322; = CO × [(1.36 × Hb × SaO&#8322;) + (0.003 × PaO&#8322;)]</text>
+        <text x="20" y="442" font-size="11.5" fill="currentColor" fill-opacity=".8">Normal DO&#8322;:VO&#8322; ≈ 5:1  ·  ERo&#8322; ≈ 20%  ·  DO&#8322; ≈ 12 mL O&#8322;/kg/min, VO&#8322; ≈ 2.4 mL O&#8322;/kg/min</text>
+        <text x="20" y="464" font-size="11.5" font-weight="600" fill="#A03728">VO&#8322; becomes supply-dependent once DO&#8322;:VO&#8322; falls below 2:1 — the “critical DO&#8322;”, i.e. maximal extraction.</text>
+      </g>
+    </svg>

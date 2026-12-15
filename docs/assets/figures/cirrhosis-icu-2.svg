@@ -1,0 +1,54 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox="0 0 760 400" role="img" aria-labelledby="cascT"><style>svg{
+  --bg:#f4f6f3; --surface:#ffffff; --fg:#1a2420; --muted:#56635c; --line:#d5ddd7;
+  --accent:#9a5b00;        /* bile / bilirubin amber */
+  --accent-soft:#f6ead7;
+  --teal:#1f6f68; --teal-soft:#dcefeb;
+  --red:#a8322a; --red-soft:#f7e1de;
+  --blue:#2c5d9a; --blue-soft:#e1eaf6;
+  --display:Helvetica, Arial, sans-serif;
+  --body:Helvetica, Arial, sans-serif;
+  --mono:Helvetica, Arial, sans-serif;
+ color:var(--ink, var(--fg, #14212a)); background:#ffffff;} .fig svg{display:block;width:100%;min-width:560px;height:auto} svg text{font-family:var(--body);fill:var(--fg)} svg .t-muted{fill:var(--muted)} svg .t-acc{fill:var(--accent)} svg .t-red{fill:var(--red)} svg .t-teal{fill:var(--teal)} svg .t-blue{fill:var(--blue)} svg .box{fill:var(--bg);stroke:var(--line);stroke-width:1.5} svg .box-acc{fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.5} svg .box-red{fill:var(--red-soft);stroke:var(--red);stroke-width:1.5} svg .box-teal{fill:var(--teal-soft);stroke:var(--teal);stroke-width:1.5} svg .box-blue{fill:var(--blue-soft);stroke:var(--blue);stroke-width:1.5} svg .ln{stroke:var(--muted);stroke-width:1.6;fill:none} svg .ln-acc{stroke:var(--accent);stroke-width:2;fill:none} svg .ln-red{stroke:var(--red);stroke-width:2;fill:none} svg .ln-teal{stroke:var(--teal);stroke-width:2;fill:none} svg .fill-acc{fill:var(--accent)} svg .fill-red{fill:var(--red)} svg .fill-teal{fill:var(--teal)} svg .fill-muted{fill:var(--muted)} svg .fill-blue{fill:var(--blue)}</style><rect x='-10000' y='-10000' width='30000' height='30000' fill='#ffffff'/>
+  <title id="cascT">Splanchnic vasodilation cascade leading to ascites, hyponatremia and hepatorenal syndrome</title>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" class="fill-muted"/></marker>
+  <marker id="arR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" class="fill-red"/></marker></defs>
+  <g font-size="13">
+  <rect x="260" y="14" width="240" height="44" rx="8" class="box-acc"/>
+  <text x="380" y="34" text-anchor="middle" font-weight="600">Portal hypertension</text>
+  <text x="380" y="50" text-anchor="middle" font-size="11" class="t-muted">+ bacterial translocation (PAMPs, cytokines)</text>
+  <line x1="380" y1="58" x2="380" y2="84" class="ln" marker-end="url(#ar)"/>
+  <rect x="230" y="86" width="300" height="44" rx="8" class="box"/>
+  <text x="380" y="106" text-anchor="middle" font-weight="600">Splanchnic arterial vasodilation</text>
+  <text x="380" y="122" text-anchor="middle" font-size="11" class="t-muted">NO ↑, CO ↑, glucagon, VEGF · low SVR, high CO</text>
+  <line x1="380" y1="130" x2="380" y2="156" class="ln" marker-end="url(#ar)"/>
+  <rect x="230" y="158" width="300" height="40" rx="8" class="box-red"/>
+  <text x="380" y="183" text-anchor="middle" font-weight="600">↓ Effective arterial blood volume</text>
+  <line x1="380" y1="198" x2="380" y2="222" class="ln" marker-end="url(#ar)"/>
+  <rect x="150" y="224" width="460" height="44" rx="8" class="box"/>
+  <text x="380" y="244" text-anchor="middle" font-weight="600">RAAS ↑ · Sympathetic ↑ · Non-osmotic ADH ↑</text>
+  <text x="380" y="260" text-anchor="middle" font-size="11" class="t-muted">baroreceptor-driven; worse with each step of disease</text>
+  <line x1="240" y1="268" x2="120" y2="310" class="ln" marker-end="url(#ar)"/>
+  <line x1="380" y1="268" x2="380" y2="310" class="ln" marker-end="url(#ar)"/>
+  <line x1="520" y1="268" x2="640" y2="310" class="ln" marker-end="url(#ar)"/>
+  <rect x="20" y="312" width="210" height="72" rx="8" class="box-teal"/>
+  <text x="125" y="334" text-anchor="middle" font-weight="600">Na⁺ retention</text>
+  <text x="125" y="352" text-anchor="middle" font-size="11">UNa &lt;10–20, ascites, edema,</text>
+  <text x="125" y="367" text-anchor="middle" font-size="11">hepatic hydrothorax</text>
+  <rect x="275" y="312" width="210" height="72" rx="8" class="box-teal"/>
+  <text x="380" y="334" text-anchor="middle" font-weight="600">Free-water retention</text>
+  <text x="380" y="352" text-anchor="middle" font-size="11">dilutional (hypervolemic)</text>
+  <text x="380" y="367" text-anchor="middle" font-size="11">hyponatremia</text>
+  <rect x="530" y="312" width="210" height="72" rx="8" class="box-red"/>
+  <text x="635" y="334" text-anchor="middle" font-weight="600">Renal vasoconstriction</text>
+  <text x="635" y="352" text-anchor="middle" font-size="11">↓ GFR with intact tubules</text>
+  <text x="635" y="367" text-anchor="middle" font-size="11" font-weight="600">= HRS-AKI</text>
+  </g>
+  <g font-size="11">
+  <text x="560" y="110" class="t-red">Precipitants that shove</text>
+  <text x="560" y="124" class="t-red">patients down this cascade:</text>
+  <text x="560" y="140" class="t-red">SBP / sepsis · GI bleed</text>
+  <text x="560" y="154" class="t-red">LVP without albumin</text>
+  <text x="560" y="168" class="t-red">overdiuresis · NSAIDs</text>
+  <text x="560" y="182" class="t-red">NSBB in refractory ascites</text>
+  </g>
+</svg>

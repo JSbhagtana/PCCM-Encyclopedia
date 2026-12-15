@@ -1,0 +1,45 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox="0 0 760 430" role="img" aria-labelledby="akiT"><style>svg{
+  --bg:#f4f6f3; --surface:#ffffff; --fg:#1a2420; --muted:#56635c; --line:#d5ddd7;
+  --accent:#9a5b00;        /* bile / bilirubin amber */
+  --accent-soft:#f6ead7;
+  --teal:#1f6f68; --teal-soft:#dcefeb;
+  --red:#a8322a; --red-soft:#f7e1de;
+  --blue:#2c5d9a; --blue-soft:#e1eaf6;
+  --display:Helvetica, Arial, sans-serif;
+  --body:Helvetica, Arial, sans-serif;
+  --mono:Helvetica, Arial, sans-serif;
+ color:var(--ink, var(--fg, #14212a)); background:#ffffff;} .fig svg{display:block;width:100%;min-width:560px;height:auto} svg text{font-family:var(--body);fill:var(--fg)} svg .t-muted{fill:var(--muted)} svg .t-acc{fill:var(--accent)} svg .t-red{fill:var(--red)} svg .t-teal{fill:var(--teal)} svg .t-blue{fill:var(--blue)} svg .box{fill:var(--bg);stroke:var(--line);stroke-width:1.5} svg .box-acc{fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.5} svg .box-red{fill:var(--red-soft);stroke:var(--red);stroke-width:1.5} svg .box-teal{fill:var(--teal-soft);stroke:var(--teal);stroke-width:1.5} svg .box-blue{fill:var(--blue-soft);stroke:var(--blue);stroke-width:1.5} svg .ln{stroke:var(--muted);stroke-width:1.6;fill:none} svg .ln-acc{stroke:var(--accent);stroke-width:2;fill:none} svg .ln-red{stroke:var(--red);stroke-width:2;fill:none} svg .ln-teal{stroke:var(--teal);stroke-width:2;fill:none} svg .fill-acc{fill:var(--accent)} svg .fill-red{fill:var(--red)} svg .fill-teal{fill:var(--teal)} svg .fill-muted{fill:var(--muted)} svg .fill-blue{fill:var(--blue)}</style><rect x='-10000' y='-10000' width='30000' height='30000' fill='#ffffff'/>
+  <title id="akiT">Algorithm for AKI in cirrhosis per ADQI-ICA 2024</title>
+  <defs><marker id="a4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" class="fill-muted"/></marker></defs>
+  <g font-size="12">
+  <rect x="190" y="10" width="380" height="50" rx="8" class="box-acc"/>
+  <text x="380" y="30" text-anchor="middle" font-weight="600">AKI: Cr ↑ ≥0.3 mg/dL in 48 h or ≥50% in 7 days</text>
+  <text x="380" y="48" text-anchor="middle">and/or urine output ≤0.5 mL/kg/h for ≥6 h</text>
+  <line x1="380" y1="60" x2="380" y2="80" class="ln" marker-end="url(#a4)"/>
+  <rect x="120" y="82" width="520" height="70" rx="8" class="box"/>
+  <text x="380" y="102" text-anchor="middle" font-weight="600">Immediately: stop diuretics, NSAIDs, nephrotoxins; hold/reduce NSBB; treat infection</text>
+  <text x="380" y="120" text-anchor="middle">diagnostic paracentesis, cultures, UA + sediment, urine Na, renal US, ± urine NGAL</text>
+  <text x="380" y="138" text-anchor="middle">Assess volume (exam, POCUS, response to fluid). Replace blood loss with blood.</text>
+  <line x1="380" y1="152" x2="380" y2="172" class="ln" marker-end="url(#a4)"/>
+  <rect x="120" y="174" width="520" height="62" rx="8" class="box-teal"/>
+  <text x="380" y="194" text-anchor="middle" font-weight="600">Volume-depleted or unclear? Give fluid / 20–25% albumin 1 g/kg (max 100 g)</text>
+  <text x="380" y="212" text-anchor="middle">Reassess at 24 h. If euvolemic or overloaded, do NOT give a 48-h albumin</text>
+  <text x="380" y="228" text-anchor="middle">challenge; it only delays vasoconstrictors.</text>
+  <line x1="250" y1="236" x2="170" y2="268" class="ln" marker-end="url(#a4)"/>
+  <line x1="510" y1="236" x2="590" y2="268" class="ln" marker-end="url(#a4)"/>
+  <rect x="20" y="270" width="300" height="80" rx="8" class="box"/>
+  <text x="170" y="292" text-anchor="middle" font-weight="600">Improves</text>
+  <text x="170" y="310" text-anchor="middle">→ prerenal AKI; treat the trigger</text>
+  <text x="170" y="330" text-anchor="middle" font-weight="600">Other cause found</text>
+  <text x="170" y="346" text-anchor="middle">→ ATN, AIN, obstruction, GN, shock</text>
+  <rect x="380" y="270" width="370" height="150" rx="8" class="box-red"/>
+  <text x="565" y="290" text-anchor="middle" font-weight="600">No response at 24 h, no other cause = HRS-AKI</text>
+  <text x="392" y="312">• Terlipressin + albumin (first line)</text>
+  <text x="404" y="328" class="t-muted">bolus 1 mg q4–6h or infusion 2 mg/day; escalate if</text>
+  <text x="404" y="344" class="t-muted">Cr not ↓25%; check SpO₂, avoid if overloaded/ACLF-3</text>
+  <text x="392" y="364">• Norepinephrine 0.5–3 mg/h (ICU, central line)</text>
+  <text x="404" y="380" class="t-muted">titrate to MAP ↑ ≥10 mmHg</text>
+  <text x="392" y="400">• Midodrine + octreotide only if neither is possible</text>
+  <text x="392" y="416">• Albumin 20–40 g/day · urgent transplant evaluation</text>
+  </g>
+</svg>

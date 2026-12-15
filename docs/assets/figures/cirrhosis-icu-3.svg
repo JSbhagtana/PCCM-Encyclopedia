@@ -1,0 +1,59 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox="0 0 760 360" role="img" aria-labelledby="nh3T"><style>svg{
+  --bg:#f4f6f3; --surface:#ffffff; --fg:#1a2420; --muted:#56635c; --line:#d5ddd7;
+  --accent:#9a5b00;        /* bile / bilirubin amber */
+  --accent-soft:#f6ead7;
+  --teal:#1f6f68; --teal-soft:#dcefeb;
+  --red:#a8322a; --red-soft:#f7e1de;
+  --blue:#2c5d9a; --blue-soft:#e1eaf6;
+  --display:Helvetica, Arial, sans-serif;
+  --body:Helvetica, Arial, sans-serif;
+  --mono:Helvetica, Arial, sans-serif;
+ color:var(--ink, var(--fg, #14212a)); background:#ffffff;} .fig svg{display:block;width:100%;min-width:560px;height:auto} svg text{font-family:var(--body);fill:var(--fg)} svg .t-muted{fill:var(--muted)} svg .t-acc{fill:var(--accent)} svg .t-red{fill:var(--red)} svg .t-teal{fill:var(--teal)} svg .t-blue{fill:var(--blue)} svg .box{fill:var(--bg);stroke:var(--line);stroke-width:1.5} svg .box-acc{fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.5} svg .box-red{fill:var(--red-soft);stroke:var(--red);stroke-width:1.5} svg .box-teal{fill:var(--teal-soft);stroke:var(--teal);stroke-width:1.5} svg .box-blue{fill:var(--blue-soft);stroke:var(--blue);stroke-width:1.5} svg .ln{stroke:var(--muted);stroke-width:1.6;fill:none} svg .ln-acc{stroke:var(--accent);stroke-width:2;fill:none} svg .ln-red{stroke:var(--red);stroke-width:2;fill:none} svg .ln-teal{stroke:var(--teal);stroke-width:2;fill:none} svg .fill-acc{fill:var(--accent)} svg .fill-red{fill:var(--red)} svg .fill-teal{fill:var(--teal)} svg .fill-muted{fill:var(--muted)} svg .fill-blue{fill:var(--blue)}</style><rect x='-10000' y='-10000' width='30000' height='30000' fill='#ffffff'/>
+  <title id="nh3T">Inter-organ ammonia trafficking in cirrhosis</title>
+  <defs><marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" class="fill-acc"/></marker>
+  <marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" class="fill-teal"/></marker></defs>
+  <g font-size="12">
+  <rect x="20" y="230" width="170" height="100" rx="10" class="box-acc"/>
+  <text x="105" y="252" text-anchor="middle" font-weight="600" font-size="13">Gut (main source)</text>
+  <text x="105" y="270" text-anchor="middle">bacterial urease (colon)</text>
+  <text x="105" y="286" text-anchor="middle">enterocyte glutaminase</text>
+  <text x="105" y="302" text-anchor="middle">blood in gut = protein load</text>
+  <text x="105" y="318" text-anchor="middle" class="t-muted">constipation ↑ absorption</text>
+  <rect x="290" y="210" width="190" height="120" rx="10" class="box"/>
+  <text x="385" y="232" text-anchor="middle" font-weight="600" font-size="13">Liver (failing)</text>
+  <text x="385" y="250" text-anchor="middle">periportal urea cycle</text>
+  <text x="385" y="266" text-anchor="middle">perivenous glutamine synthetase</text>
+  <text x="385" y="290" text-anchor="middle" class="t-red">portosystemic shunts &amp; TIPS</text>
+  <text x="385" y="306" text-anchor="middle" class="t-red">bypass both steps</text>
+  <line x1="190" y1="280" x2="288" y2="270" class="ln-acc" marker-end="url(#a2)"/>
+  <text x="208" y="262" font-size="11">portal vein</text>
+  <rect x="580" y="230" width="160" height="100" rx="10" class="box-teal"/>
+  <text x="660" y="252" text-anchor="middle" font-weight="600" font-size="13">Skeletal muscle</text>
+  <text x="660" y="270" text-anchor="middle">glutamine synthetase</text>
+  <text x="660" y="286" text-anchor="middle">= backup sink</text>
+  <text x="660" y="310" text-anchor="middle" class="t-red">sarcopenia removes it</text>
+  <rect x="580" y="60" width="160" height="104" rx="10" class="box-blue"/>
+  <text x="660" y="82" text-anchor="middle" font-weight="600" font-size="13">Kidney</text>
+  <text x="660" y="100" text-anchor="middle">makes NH₃ from glutamine</text>
+  <text x="660" y="118" text-anchor="middle" class="t-red">↑ with hypokalemia</text>
+  <text x="660" y="134" text-anchor="middle" class="t-red">↑ with alkalosis</text>
+  <text x="660" y="150" text-anchor="middle" class="t-muted">(overdiuresis!)</text>
+  <rect x="280" y="20" width="210" height="130" rx="10" class="box-red"/>
+  <text x="385" y="42" text-anchor="middle" font-weight="600" font-size="13">Brain (astrocyte)</text>
+  <text x="385" y="60" text-anchor="middle">NH₃ + glutamate → glutamine</text>
+  <text x="385" y="78" text-anchor="middle">glutamine = osmolyte → swelling</text>
+  <text x="385" y="96" text-anchor="middle">“Trojan horse” mitochondrial injury</text>
+  <text x="385" y="114" text-anchor="middle">↑ GABA-ergic tone (neurosteroids)</text>
+  <text x="385" y="132" text-anchor="middle" class="t-muted">inflammation amplifies all of it</text>
+  <line x1="385" y1="208" x2="385" y2="152" class="ln-acc" marker-end="url(#a2)"/>
+  <text x="392" y="186" font-size="11">systemic NH₃</text>
+  <line x1="482" y1="280" x2="578" y2="280" class="ln-teal" marker-end="url(#a3)"/>
+  <line x1="578" y1="112" x2="492" y2="100" class="ln-acc" marker-end="url(#a2)"/>
+  <text x="20" y="40" font-weight="600" font-size="13">NH₃ ⇌ NH₄⁺ (pKa ≈ 9.2)</text>
+  <text x="20" y="60">Uncharged NH₃ crosses the</text>
+  <text x="20" y="76">blood–brain barrier.</text>
+  <text x="20" y="96">Alkalosis → more NH₃ → worse HE.</text>
+  <text x="20" y="116">Colonic acidification by lactulose</text>
+  <text x="20" y="132">traps NH₄⁺ in stool.</text>
+  </g>
+</svg>
