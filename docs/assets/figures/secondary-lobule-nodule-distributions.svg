@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <rect width="900" height="400" fill="#ffffff"/>
+  <text x="450" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2d3d">Where nodules sit in the secondary pulmonary lobule</text>
+  <!-- panel template: pleura on top, lobule polygon -->
+  <g id="p1" transform="translate(30,50)">
+    <line x1="0" y1="10" x2="260" y2="10" stroke="#555" stroke-width="3"/>
+    <text x="130" y="4" text-anchor="middle" font-size="11" fill="#555">pleura / fissure</text>
+    <polygon points="20,10 240,10 250,150 200,270 60,270 10,150" fill="#eef4fb" stroke="#7a8ea6" stroke-width="2" stroke-dasharray="6 3"/>
+    <line x1="130" y1="270" x2="130" y2="90" stroke="#2b6cb0" stroke-width="5"/>
+    <line x1="130" y1="140" x2="90" y2="110" stroke="#2b6cb0" stroke-width="3"/>
+    <line x1="130" y1="140" x2="170" y2="110" stroke="#2b6cb0" stroke-width="3"/>
+    <!-- perilymphatic nodules: on septa, pleura, bronchovascular bundle -->
+    <g fill="#c0392b">
+      <circle cx="50" cy="10" r="6"/><circle cx="110" cy="10" r="6"/><circle cx="190" cy="10" r="6"/>
+      <circle cx="15" cy="90" r="6"/><circle cx="12" cy="170" r="6"/><circle cx="245" cy="90" r="6"/><circle cx="240" cy="175" r="6"/>
+      <circle cx="120" cy="230" r="6"/><circle cx="140" cy="190" r="6"/><circle cx="120" cy="150" r="6"/>
+      <circle cx="35" cy="215" r="6"/><circle cx="225" cy="225" r="6"/>
+    </g>
+    <text x="130" y="300" text-anchor="middle" font-weight="bold" fill="#1f2d3d">Perilymphatic</text>
+    <text x="130" y="318" text-anchor="middle" font-size="12">On pleura, fissures, septa and the central bundle</text>
+    <text x="130" y="336" text-anchor="middle" font-size="12">Sarcoidosis, lymphangitic carcinoma, silicosis</text>
+  </g>
+  <g transform="translate(320,50)">
+    <line x1="0" y1="10" x2="260" y2="10" stroke="#555" stroke-width="3"/>
+    <text x="130" y="4" text-anchor="middle" font-size="11" fill="#555">pleura / fissure</text>
+    <polygon points="20,10 240,10 250,150 200,270 60,270 10,150" fill="#eef4fb" stroke="#7a8ea6" stroke-width="2" stroke-dasharray="6 3"/>
+    <rect x="0" y="12" width="260" height="22" fill="#d4e8d4" opacity="0.7"/>
+    <text x="130" y="28" text-anchor="middle" font-size="11" fill="#2f6b2f">spared rim (about 5–10 mm)</text>
+    <line x1="130" y1="270" x2="130" y2="90" stroke="#2b6cb0" stroke-width="5"/>
+    <line x1="130" y1="140" x2="90" y2="110" stroke="#2b6cb0" stroke-width="3"/>
+    <line x1="130" y1="140" x2="170" y2="110" stroke="#2b6cb0" stroke-width="3"/>
+    <g fill="#c0392b">
+      <circle cx="90" cy="106" r="9"/><circle cx="170" cy="106" r="9"/><circle cx="130" cy="86" r="9"/>
+    </g>
+    <text x="130" y="300" text-anchor="middle" font-weight="bold" fill="#1f2d3d">Centrilobular</text>
+    <text x="130" y="318" text-anchor="middle" font-size="12">Around the lobular bronchiole; pleura spared</text>
+    <text x="130" y="336" text-anchor="middle" font-size="12">HP, respiratory bronchiolitis; tree-in-bud = infection</text>
+  </g>
+  <g transform="translate(610,50)">
+    <line x1="0" y1="10" x2="260" y2="10" stroke="#555" stroke-width="3"/>
+    <text x="130" y="4" text-anchor="middle" font-size="11" fill="#555">pleura / fissure</text>
+    <polygon points="20,10 240,10 250,150 200,270 60,270 10,150" fill="#eef4fb" stroke="#7a8ea6" stroke-width="2" stroke-dasharray="6 3"/>
+    <line x1="130" y1="270" x2="130" y2="90" stroke="#2b6cb0" stroke-width="5"/>
+    <line x1="130" y1="140" x2="90" y2="110" stroke="#2b6cb0" stroke-width="3"/>
+    <line x1="130" y1="140" x2="170" y2="110" stroke="#2b6cb0" stroke-width="3"/>
+    <g fill="#c0392b">
+      <circle cx="70" cy="10" r="5"/><circle cx="60" cy="60" r="5"/><circle cx="200" cy="55" r="5"/><circle cx="105" cy="180" r="5"/>
+      <circle cx="175" cy="200" r="5"/><circle cx="35" cy="140" r="5"/><circle cx="225" cy="130" r="5"/><circle cx="150" cy="240" r="5"/>
+      <circle cx="130" cy="120" r="5"/><circle cx="80" cy="240" r="5"/><circle cx="242" cy="100" r="5"/>
+    </g>
+    <text x="130" y="300" text-anchor="middle" font-weight="bold" fill="#1f2d3d">Random</text>
+    <text x="130" y="318" text-anchor="middle" font-size="12">Even scatter, some touching pleura</text>
+    <text x="130" y="336" text-anchor="middle" font-size="12">Blood-borne: miliary TB/fungi, metastases</text>
+  </g>
+  <g font-size="11" fill="#444">
+    <line x1="40" y1="385" x2="60" y2="385" stroke="#2b6cb0" stroke-width="5"/><text x="66" y="389">lobular bronchiole and artery (core)</text>
+    <line x1="300" y1="385" x2="330" y2="385" stroke="#7a8ea6" stroke-width="2" stroke-dasharray="6 3"/><text x="336" y="389">interlobular septum (veins, lymphatics)</text>
+    <circle cx="610" cy="384" r="5" fill="#c0392b"/><text x="620" y="389">nodule</text>
+  </g>
+</svg>

@@ -1,8 +1,9 @@
 """Add a 'Board review' section to each wiki/Medicine topic page.
 Content: Murray & Nadel reading-guide summaries (Claude's own words) + facts from Jag's Anki decks (CHEST 2025 board review)
 + routed SEEK/high-yield cards. Re-runnable: replaces the block between the markers."""
-import os, re, json, glob, html
-V = os.path.expanduser("~/mnt/Claude")
+import os, re, json, glob, html, sys
+# Vault path: --vault <path>, else $PCCM_VAULT, else ~/mnt/Claude (the device shell mount)
+V = (sys.argv[sys.argv.index("--vault") + 1] if "--vault" in sys.argv else os.environ.get("PCCM_VAULT") or os.path.expanduser("~/mnt/Claude"))
 M = V + "/wiki/Medicine"
 ANKI = V + "/sources/boards/pulm-anki"
 RG = json.load(open(V + "/sources/boards/reading-guide-text.json"))
@@ -151,6 +152,8 @@ def apply(page, rgs, decks, who):
     p = f"{M}/{page}"
     t = open(p, encoding="utf-8").read()
     t = re.sub(re.escape(START) + r".*?" + re.escape(END) + r"\n*", "", t, flags=re.S)
+    # remove previously appended source lines from an earlier run BEFORE numbering (otherwise numbers grow by 2 each run)
+    t = re.sub(r"\n\d+\. Murray & Nadel reading guide \(Claude's summaries.*?\n\d+\. Anki deck text exports:[^\n]*", "", t, flags=re.S)
     # source numbers for the new block
     srcs = re.findall(r"^(\d+)\. ", t.split("## Sources")[-1], re.M) if "## Sources" in t else []
     n = max(map(int, srcs)) if srcs else 0
@@ -158,8 +161,6 @@ def apply(page, rgs, decks, who):
     b = block(page, rgs, decks, who).replace("[RG]", f"[{rg_n}]").replace("[AN]", f"[{an_n}]")
     deckfiles = [os.path.basename(deck(d)) for d in decks if deck(d)] + (["mixed SEEK / high-yield decks 12, 13, 25, 26, 36"] if ROUTES.get(page) else [])
     newsrc = f"{rg_n}. Murray & Nadel reading guide (Claude's summaries of the textbook chapters), see library\n{an_n}. Anki deck text exports: " + "; ".join(f"[{d}](<../../../sources/boards/pulm-anki/{d}>)" if d.endswith('.txt') else d for d in deckfiles)
-    # remove previously appended source lines from an earlier run
-    t = re.sub(r"\n\d+\. Murray & Nadel reading guide \(Claude's summaries.*?\n\d+\. Anki deck text exports:[^\n]*", "", t, flags=re.S)
     if "## Related" in t:
         t = t.replace("## Related", b + "\n\n## Related", 1)
     else:

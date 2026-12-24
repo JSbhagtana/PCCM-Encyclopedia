@@ -1,0 +1,123 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="description" content="A full review of the statistics a pulmonary and critical care fellow actually meets: how a 2×2 table and Bayes&#x27; rule turn test results into probabilities, how hazard ratios, confidence intervals and p-values are built and misread, how to turn a trial result into an NNT, how non-inferiority works, and why so many ICU trials are negative or fragile."><title>Reading the numbers: a working guide to statistics for journal club and the boards · PCCM Encyclopedia</title>
+<link rel="stylesheet" href="../assets/style.css"></head><body>
+<header class="top"><a class="brand" href="../index.html"><span class="mark">◐</span> PCCM Encyclopedia</a>
+<nav><a href="../index.html">Home</a><a href="../today.html">Today's topic</a><a href="../encyclopedia.html">Encyclopedia</a><a href="../articles.html" class=on>Articles</a><a href="../about.html">About</a></nav></header><main><article class="article"><p class="kicker">Topic of the day · 2026-12-16</p><h1>Reading the numbers: a working guide to statistics for journal club and the boards</h1><p class="lede">A full review of the statistics a pulmonary and critical care fellow actually meets: how a 2×2 table and Bayes&#x27; rule turn test results into probabilities, how hazard ratios, confidence intervals and p-values are built and misread, how to turn a trial result into an NNT, how non-inferiority works, and why so many ICU trials are negative or fragile.</p><h2 id="why-this-matters">Why this matters</h2>
+<p>Every decision in the unit rests on a number someone else produced: a sensitivity quoted on rounds, a hazard ratio in an abstract, a "non-inferior" trial that changes a protocol. The statistics are not decoration. They tell you how big an effect is, how sure the authors can be, and whether the effect applies to the patient in front of you. The ABIM blueprint tests this directly (sensitivity, likelihood ratios, NNT, study design), and journal club tests it in public. [1][2]</p>
+<p>The good news is that a small toolkit covers almost everything. For any results paragraph, ask three questions in order: <strong>what was compared, how big is the effect, and how sure are we?</strong> Size and certainty are separate things. A result can be large but uncertain, or tiny but rock-solid, and most misreadings come from merging the two. [1]</p>
+<h2 id="core-mechanism-where-the-numbers-come-from">Core mechanism: where the numbers come from</h2>
+<h3 id="the-22-table-is-the-physiology-of-a-diagnostic-test">The 2×2 table is the physiology of a diagnostic test</h3>
+<p>Lay out disease (present or absent) against the test (positive or negative). Call the cells a (true positive), b (false positive), c (false negative) and d (true negative). Then:</p>
+<ul>
+<li><strong>Sensitivity</strong> = a/(a+c): the share of diseased patients the test catches. A highly sensitive test is good for <strong>ruling out</strong> disease when it is negative. [2]</li>
+<li><strong>Specificity</strong> = d/(b+d): the share of healthy patients it correctly clears. A highly specific test is good for <strong>ruling in</strong> disease when it is positive. [2]</li>
+<li><strong>PPV</strong> = a/(a+b) and <strong>NPV</strong> = d/(c+d): what a result means for the person holding it. Unlike sensitivity and specificity, <strong>predictive values change with prevalence</strong>. [2]</li>
+</ul>
+<p>That last point is the whole game. Sensitivity and specificity are properties of the test, measured within the diseased and the healthy separately. Predictive values mix the test with the population. Take a test with sensitivity 90% and specificity 80%. In a population where 10% have the disease, a positive result is right only about one time in three (PPV 33%) and a negative result is almost always right (NPV about 99%). Apply the same test where half have the disease and PPV rises to about 82% while NPV falls to about 89%. Same test, different meaning. (Worked from the definitions in [2].)</p>
+<h3 id="likelihood-ratios-carry-the-test-from-one-patient-to-the-next">Likelihood ratios carry the test from one patient to the next</h3>
+<p>A likelihood ratio packs sensitivity and specificity into one number that does not depend on prevalence:</p>
+<ul>
+<li><strong>LR+</strong> = sensitivity ÷ (1 − specificity). With 90% and 80%, LR+ = 0.9/0.2 = 4.5.</li>
+<li><strong>LR−</strong> = (1 − sensitivity) ÷ specificity. Here 0.1/0.8 = 0.125. [2]</li>
+</ul>
+<p>Bayes' rule then works in odds: <strong>post-test odds = pre-test odds × LR</strong>. As a rough guide, an LR+ above 10 or an LR− below 0.1 changes probability a lot; values between about 0.5 and 2 barely move it. [2] Fagan's 1975 nomogram is simply a way to do this multiplication with a ruler. [5]</p>
+<p><img src="../assets/figures/lr-pretest-posttest.svg" alt="Pre-test to post-test probability curves for likelihood ratios from 0.1 to 10" /> <em>Figure 1. How a likelihood ratio moves probability. Each curve is Bayes' rule in odds form; the dots work through the VAP clinical rule. Original diagram drawn by Claude; likelihood ratios from the board decks in this vault.</em></p>
+<p>Figure 1 shows why the same test helps in one patient and not another. The curves are steepest in the middle: a test shifts probability most when you are genuinely unsure, and very little when you already know the answer. The clinical rule for VAP (two of fever, abnormal white count or purulent sputum, plus a new infiltrate) has sensitivity about 69% and specificity about 75%, giving LR+ about 2.8 and LR− about 0.4. [3] Starting from a pre-test probability of 30%, a positive rule takes you to about 55% and a negative rule to about 15%. Neither result settles the question, which is why VAP is both over- and under-diagnosed. [3]</p>
+<h3 id="from-events-to-effect-sizes">From events to effect sizes</h3>
+<p>For treatments, the raw material is the event rate in each arm. If 20% of controls and 15% of treated patients have the event:</p>
+<ul>
+<li><strong>Absolute risk reduction (ARR)</strong> = 20% − 15% = 5 percentage points.</li>
+<li><strong>Relative risk reduction (RRR)</strong> = 5/20 = 25%.</li>
+<li><strong>Number needed to treat (NNT)</strong> = 1/ARR = 1/0.05 = 20. [2]</li>
+</ul>
+<p>The relative effect often travels from one population to another fairly well; the absolute effect does not. Apply the same 25% RRR to a patient whose baseline risk is 4%, and the ARR shrinks to 1 point and the NNT grows to 100. This is why an impressive relative reduction can mean little for a low-risk patient. (Arithmetic from [2].)</p>
+<p>Case-control studies sample by outcome, so they cannot measure incidence and cannot give a relative risk. They give an <strong>odds ratio</strong> instead. [2] When the outcome is rare, the odds ratio approximates the relative risk; when it is common, it exaggerates it. In DeBiasi's thoracentesis cohort, 30-day mortality was 47% with bilateral effusions and 17% with unilateral ones. [4] The crude risk ratio is about 2.8, but the odds ratio is about 4.3.</p>
+<h2 id="clinical-picture-how-the-numbers-appear-in-papers">Clinical picture: how the numbers appear in papers</h2>
+<h3 id="mortality-is-always-tied-to-a-clock">Mortality is always tied to a clock</h3>
+<p>A mortality rate is a simple proportion with a time window, and the window changes everything. DeBiasi's 308 patients had 21% mortality at 30 days and 51% at one year. [1][4] "All-cause" mortality counts every death. It is unbiased and easy to measure, but it cannot show that the effusion caused the death; an effusion may simply mark a very sick patient. [1]</p>
+<h3 id="survival-curves-censoring-and-the-log-rank-test">Survival curves, censoring and the log-rank test</h3>
+<p>A Kaplan–Meier curve is a staircase that starts at 100% and steps down at each death. Tick marks are <strong>censored</strong> patients, people still alive when their follow-up ended. They are not deaths, and they leave the denominator without dragging the curve down. The log-rank test gives the p-value for "are these two curves different?". [1] In DeBiasi, the bilateral curve sat clearly below the unilateral curve (log-rank p = 0.0003 at 30 days). In Kookoolis's retrospective review of 104 inpatients, the curves for tapped and untapped patients overlapped and crossed (p = 0.74), mostly because only 11 patients were tapped. [1]</p>
+<h3 id="hazard-ratios-and-the-cox-model">Hazard ratios and the Cox model</h3>
+<p>A hazard ratio compares the <strong>rate</strong> of an event between two groups at any moment of follow-up. An HR of 2.58 means the exposed group is dying about 2.6 times as fast as the reference group. Every HR has a referent, and flipping the referent inverts the number. [1] DeBiasi set malignancy as the reference for cause of effusion, so heart failure came out at HR 0.33 and infection at 0.20. That does not mean those effusions are harmless; it means they are less deadly than malignant ones. [1]</p>
+<p>The Cox proportional-hazards model is the machine that produces adjusted HRs. It estimates one variable's effect while holding the others constant, which is what "adjusted" or "multivariable" means. DeBiasi adjusted for age, sex, race, comorbidity count, laterality and cause, and bilateral effusion stayed significant (HR 2.58, 95% CI 1.44–4.63); each extra comorbidity added risk (HR 1.21, 1.05–1.39). [1][4] Adjustment only handles the confounders someone measured and entered.</p>
+<h2 id="diagnosis-reading-certainty">Diagnosis: reading certainty</h2>
+<h3 id="confidence-intervals">Confidence intervals</h3>
+<p>A 95% confidence interval is the range of effects reasonably compatible with the data. For a ratio (HR, RR, OR), the no-effect value is 1, so you can read significance straight off the interval: entirely above 1 means significant harm or risk, entirely below 1 means significant benefit, and crossing 1 means not significant. For a difference (ARR, mean difference), the no-effect value is 0. [1]</p>
+<p><img src="../assets/figures/hazard-ratio-ci-reading.svg" alt="Forest-style plot of four adjusted hazard ratios with their confidence intervals" /> <em>Figure 2. Reading a hazard ratio on a log scale, using the adjusted HRs reported in the two thoracentesis cohorts. Original diagram drawn by Claude; values from Jag's journal club guide and DeBiasi 2015.</em></p>
+<p>The <strong>width</strong> carries information too (Figure 2). Kookoolis found malignancy predicted 30-day death with HR 6.9 (95% CI 1.6–29.9). That is significant, but the true effect could be anything from modest to enormous, because only 16 deaths drove the estimate. DeBiasi's bilateral HR of 2.58 (1.44–4.63) is smaller but far more trustworthy. Width tracks the number of <strong>events</strong>, not the number of patients enrolled. [1] When two papers disagree, compare the widths of their intervals before believing the bigger point estimate.</p>
+<h3 id="p-values">p-values</h3>
+<p>A p-value is the probability of seeing data at least this extreme if there were truly no effect. It is not the probability that the null hypothesis is true, it says nothing about the size of the effect, and 0.049 and 0.051 are practically the same evidence. [1][12] The American Statistical Association's 2016 statement makes the same points and warns against drawing conclusions from whether p crosses 0.05 alone. [12] And "not significant" does not mean "no effect": Kookoolis's thoracentesis signal (p = 0.74 with 11 patients) is absence of evidence, not evidence of absence. [1]</p>
+<h3 id="type-i-and-type-ii-errors-and-power">Type I and type II errors, and power</h3>
+<p>A type I error is a false positive (finding an effect that is not there); alpha, usually 0.05, caps how often this is allowed. A type II error is a false negative; power (1 − beta, usually 80–90%) is the chance of detecting a true effect of the size the trial was designed for. In the ICU, power is the weak point. Of 146 ICU randomised trials published from 2007 to 2013, only 37% were positive, and only 10% of trials with a mortality primary outcome were. Of 34 superiority trials with mortality as the outcome, only 13 enrolled enough patients to detect an absolute mortality reduction of 10 points or less, and in 22 the control-arm mortality differed from the predicted rate by at least 7.5 points. [7] Many "negative" ICU trials were simply designed to find effects larger than any real therapy produces.</p>
+<h2 id="management-turning-a-result-into-a-decision">Management: turning a result into a decision</h2>
+<h3 id="superiority-and-non-inferiority">Superiority and non-inferiority</h3>
+<p>A superiority trial asks whether the new treatment is better: the confidence interval for the difference must clear 0. A <strong>non-inferiority</strong> trial asks a different question: is the new treatment no worse than the standard by more than a pre-set margin (Δ)? It succeeds if the whole CI stays on the good side of Δ, even if it crosses 0. [6]</p>
+<p><img src="../assets/figures/superiority-vs-noninferiority.svg" alt="Six confidence intervals read against the no-difference line and the non-inferiority margin" /> <em>Figure 3. Superiority or non-inferiority: read the CI against 0 and against the margin Δ. Original schematic drawn by Claude.</em></p>
+<p>Figure 3 shows the possible results. Three features make non-inferiority trials easy to misread. <strong>The margin carries the conclusion</strong>, so it should be chosen and justified before the trial, ideally on clinical grounds and on the size of the standard treatment's own proven benefit. [6] <strong>A sloppy trial favours non-inferiority</strong>: poor adherence and crossovers blur the difference between arms, so the CONSORT extension asks for both intention-to-treat and per-protocol analyses. [6] And a result can be non-inferior yet statistically worse (row F), which is why the point estimate still matters.</p>
+<p>Non-inferiority shapes much of current pulmonary practice. On the boards: sublobar resection versus lobectomy for peripheral stage IA NSCLC of 2 cm or less (CALGB 140503), conservative care versus intervention for moderate-to-large primary spontaneous pneumothorax (Brown 2020), stopping antibiotics at day 3 in stable CAP (PTC), individualised short courses for VAP (REGARD-VAP), and the 4-month rifapentine-moxifloxacin TB regimen (Study 31). [3]</p>
+<h3 id="from-the-paper-to-the-patient">From the paper to the patient</h3>
+<p>A working sequence at the bedside:</p>
+<ol type="1">
+<li><strong>Design first.</strong> Randomised or observational, prospective or retrospective. Design caps what the statistics can claim. [1]</li>
+<li><strong>Find the referent and the absolute numbers.</strong> Convert the relative effect to an ARR at your patient's baseline risk, then to an NNT. [2]</li>
+<li><strong>Read the CI, not just the p-value.</strong> Ask whether the whole interval, including its least favourable end, would still change your practice. [1][12]</li>
+<li><strong>For a test, start from your pre-test probability.</strong> A high-NPV test is only reassuring where disease is uncommon. MRSA nasal PCR has an NPV around 96–98% for MRSA pneumonia in CAP, at a pooled prevalence near 10%, but its sensitivity in VAP is only about 40%. [3]</li>
+</ol>
+<h2 id="evidence-and-controversies">Evidence and controversies</h2>
+<h3 id="the-hazards-of-hazard-ratios">The hazards of hazard ratios</h3>
+<p>An HR is an average of moment-to-moment rate ratios over the follow-up, and it assumes that ratio is roughly constant (proportional hazards). Two problems follow. First, when curves converge or cross, a single HR describes neither the early nor the late effect, and its value depends on how long the trial ran. [10][11] Second, even in a randomised trial, the HR at later times compares groups of survivors who were selected differently by the treatment, so it can carry a built-in selection bias. [10] Alternatives that are easier to interpret include the difference in survival at a fixed time point and the <strong>restricted mean survival time</strong> (the average event-free time up to a chosen horizon). [11] When an HR is the headline, look at the curves.</p>
+<h3 id="fragile-significance">Fragile significance</h3>
+<p>The <strong>fragility index</strong> is the number of patients in the smaller-event arm whose outcome would need to flip from non-event to event for p to rise above 0.05. Across 399 trials in high-impact journals, the median was 8; a quarter had an index of 3 or less, and in over half, the index was smaller than the number of patients lost to follow-up. [8] Critical care is worse. In multicentre ICU trials reporting a significant mortality effect, the median fragility index was 2, and over 40% had an index of 1 or less. [9] A practice-changing mortality result that would vanish if two patients had done differently deserves caution and, ideally, replication.</p>
+<h3 id="early-stopping">Early stopping</h3>
+<p>A trial stopped early ends with fewer events than it was designed for, so its confidence interval and fragility deserve the checks above. PERFECT (inhaled treprostinil in PH-COPD) was stopped early for harm; the PERFECT journal club is a good case for asking how certain an early-stopped result can be.</p>
+<h2 id="board-and-bedside-pearls">Board and bedside pearls</h2>
+<ul>
+<li>Sensitive test, negative result: rules <strong>out</strong> (SnOut). Specific test, positive result: rules <strong>in</strong> (SpIn). [2]</li>
+<li>PPV and NPV move with prevalence; sensitivity, specificity and likelihood ratios do not. [2]</li>
+<li>LR+ = sens/(1 − spec); LR− = (1 − sens)/spec. Post-test odds = pre-test odds × LR. [2][5]</li>
+<li>NNT = 1/ARR. Same RRR, lower baseline risk, bigger NNT. [2]</li>
+<li>Case-control gives an <strong>odds ratio</strong>; cohort gives a <strong>relative risk</strong> or HR. With a common outcome, the OR overstates the RR. [2]</li>
+<li>For ratios, a CI crossing <strong>1</strong> is not significant; for differences, crossing <strong>0</strong>. [1]</li>
+<li>Always ask "compared with what?": an HR below 1 may only mean "less deadly than the referent". [1]</li>
+<li>Wide CIs come from few events. Kookoolis's HR 6.9 (1.6–29.9) rested on 16 deaths. [1]</li>
+<li>A negative ICU mortality trial is often an underpowered one. [7]</li>
+<li>In a non-inferiority trial, check the margin and both the ITT and per-protocol results. [6]</li>
+<li>A methacholine challenge that is negative in a symptomatic patient with normal spirometry has an excellent NPV for asthma. [3]</li>
+<li>A spiculated nodule edge carries an LR of about 5 for malignancy; a smooth edge about 0.2. The Mayo model turns the pre-test probability into a plan: under 5% serial CT, 5–60% PET or biopsy, over 60% surgery. [3]</li>
+</ul>
+<h2 id="self-test">Self-test</h2>
+<ol type="1">
+<li>A test has sensitivity 90% and specificity 80%. What are LR+ and LR−, and why is the PPV only about 33% when prevalence is 10%? <em>LR+ 4.5, LR− 0.125. With 10% prevalence, the false positives from the 90% who are healthy (18 per 100) outnumber the true positives (9 per 100).</em></li>
+<li>A drug cuts an event from 20% to 15%. What are the RRR, ARR and NNT, and what is the NNT for a patient whose baseline risk is 4%? <em>RRR 25%, ARR 5 points, NNT 20. At 4% baseline risk with the same RRR, the ARR is 1 point and the NNT is 100.</em></li>
+<li>A cohort reports HR 0.33 for death in heart-failure effusions. Is heart failure protective? <em>No. The referent was malignant effusion; heart-failure effusions carry about a third of the death rate of malignant ones, which is still high in absolute terms.</em></li>
+<li>A non-inferiority trial reports a risk difference of +1.5 points (95% CI −0.8 to +3.6) against a margin of +4. What do you conclude, and what else should you check? <em>Non-inferior (the upper limit is below the margin) but not superior (the CI crosses 0). Check how the margin was justified and whether the per-protocol analysis agrees with the ITT analysis.</em></li>
+<li>An ICU trial reports a significant mortality benefit with a fragility index of 1. What does that mean? <em>One patient in the smaller-event arm changing from survivor to death would make the result non-significant. The finding is fragile and needs replication before it changes practice.</em></li>
+</ol>
+<h2 id="related">Related</h2>
+<ul>
+<li><a href="../topics/journal-club-statistics.html">Reading the statistics (journal club guide)</a>: the topic page</li>
+<li><a href="../topics/pleural-effusion-and-thoracentesis.html">Pleural effusion and thoracentesis</a>: the three papers behind the worked examples</li>
+<li><a href="../topics/pneumonia.html">Pneumonia</a>: VAP criteria, MRSA PCR and procalcitonin test performance</li>
+<li><a href="../topics/lung-cancer.html">Lung cancer</a>: nodule likelihood ratios and the Mayo model</li>
+<li>PERFECT trial journal club</li>
+</ul>
+<h2 id="sources">Sources</h2>
+<ol type="1">
+<li>Understanding stats for journal club: Jag's guide, with every concept taught from DeBiasi 2015, Kookoolis 2014 and Bintcliffe 2016</li>
+<li>High Yield Day 2 deck: biostatistics cards (2×2 table, likelihood ratios, ARR/RRR/NNT, odds ratio)</li>
+<li>Board decks: Pneumonia (VAP rule, MRSA PCR, PTC, REGARD-VAP), Asthma (methacholine NPV), Lung Cancer I and II (nodule LRs, Mayo model, CALGB 140503), Pleural Disease I (Brown 2020), TB and LTBI (Study 31)</li>
+<li>DeBiasi EM et al. Mortality among patients with pleural effusion undergoing thoracentesis. Eur Respir J 2015;46:495–502. <a href="https://doi.org/10.1183/09031936.00217114">doi:10.1183/09031936.00217114</a> (PubMed)</li>
+<li>Fagan TJ. Nomogram for Bayes's theorem. N Engl J Med 1975;293:257. <a href="https://doi.org/10.1056/NEJM197507312930513">doi:10.1056/NEJM197507312930513</a> (PubMed)</li>
+<li>Piaggio G et al. Reporting of noninferiority and equivalence randomized trials: extension of the CONSORT 2010 statement. JAMA 2012;308:2594–604. <a href="https://doi.org/10.1001/jama.2012.87802">doi:10.1001/jama.2012.87802</a> (PubMed)</li>
+<li>Harhay MO et al. Outcomes and statistical power in adult critical care randomized trials. Am J Respir Crit Care Med 2014;189:1469–78. <a href="https://doi.org/10.1164/rccm.201401-0056CP">doi:10.1164/rccm.201401-0056CP</a> (PubMed)</li>
+<li>Walsh M et al. The statistical significance of randomized controlled trial results is frequently fragile: a case for a Fragility Index. J Clin Epidemiol 2014;67:622–8. <a href="https://doi.org/10.1016/j.jclinepi.2013.10.019">doi:10.1016/j.jclinepi.2013.10.019</a> (PubMed)</li>
+<li>Ridgeon EE et al. The Fragility Index in multicenter randomized controlled critical care trials. Crit Care Med 2016;44:1278–84. <a href="https://doi.org/10.1097/CCM.0000000000001670">doi:10.1097/CCM.0000000000001670</a> (PubMed)</li>
+<li>Hernán MA. The hazards of hazard ratios. Epidemiology 2010;21:13–5. <a href="https://doi.org/10.1097/EDE.0b013e3181c1ea43">doi:10.1097/EDE.0b013e3181c1ea43</a> (PubMed)</li>
+<li>Uno H et al. Moving beyond the hazard ratio in quantifying the between-group difference in survival analysis. J Clin Oncol 2014;32:2380–5. <a href="https://doi.org/10.1200/JCO.2014.55.2208">doi:10.1200/JCO.2014.55.2208</a> (PubMed)</li>
+<li>Wasserstein RL, Lazar NA. The ASA statement on p-values: context, process, and purpose. Am Stat 2016;70:129–33. <a href="https://doi.org/10.1080/00031305.2016.1154108">doi:10.1080/00031305.2016.1154108</a> (statistics journal, not indexed in PubMed; not re-checked tonight)</li>
+</ol>
+</article></main>
+<footer><p><strong>Educational notes for board study, not medical advice.</strong> Verify against current guidelines and primary sources before any clinical use.</p>
+<p>Built from Jag's second brain · last updated 2026-12-24</p></footer>
+<script src="../assets/search.js" defer></script></body></html>
